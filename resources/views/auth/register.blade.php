@@ -1,14 +1,13 @@
 <x-layout>
 
- <form action="{{route('register')}}" method="POST">
-  @csrf
 <div class="max-h-screen bg-white dark:bg-slate-900 flex items-center justify-center p-4">
   <div class="max-w-md w-full bg-slate-100 dark:bg-slate-800 rounded-xl shadow-lg p-8">
     <img class="flex justify-center mx-auto w-9 h-9" 
          src="https://tailwindcss.com/plus-assets/img/logos/mark.svg?color=red&shade=500" 
          alt="logo">
     
-    <form class="space-y-6">
+    <form action="{{route('register')}}" method="POST" class="space-y-6">
+      @csrf
       <div>
         <label for ="name" class="block text-sm font-medium text-slate-800 dark:text-slate-200 mb-1">Name</label>
         <input 

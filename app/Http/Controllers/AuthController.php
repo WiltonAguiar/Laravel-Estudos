@@ -67,7 +67,7 @@ public function logout(Request $request){
     $request->session()->invalidate();
     $request->session()->regenerateToken();
 
-    return redirect()->route('auth.login')->with('success', 'Logout!');
+    return redirect()->route('login')->with('success', 'Logout!');
 }
 
 }
